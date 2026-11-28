@@ -1,0 +1,21 @@
+body{ background-color:rgb(234, 234, 246);}
+    h1{color: blue;}
+    span{ color: red;}
+    header{ text-align: center;padding: 15px;border-bottom: 2px blue solid;background-color: white;}
+A{ padding: 30PX;}
+   main{ padding: 15px; margin: 15px; background-color: white;}
+    .first{ background-color: white;padding: 15px; clear: right; margin: 50px;}
+ h2{ border-bottom: 2px solid blue ;padding: 5px;}   
+ #ll{ font-size:50px; color: aqua;float: left;}
+ img{ float:right;}
+ .parent{ flex-flow: row; display: flex;}
+ .mm{ justify-content: flex-start;border: 2px blue solid ; padding: 10px; margin: 10px; position: relative;}
+ .HOT{ background-color: red;color: white; border-radius: 5px; padding: 2PX; position: absolute;top: 0;right: 0;}
+ .nn{ justify-content: center; border: 2px blue solid;padding: 10px ;margin: 10px;position: relative;}
+ .new{ background-color: green;color: azure; border-radius: 5px; padding: 2PX; position: absolute ;top: 0;right: 0;}
+ .bb{ justify-content: end; border: 2px blue solid;padding: 10px;margin: 10px }
+ h3{ color: blue;}
+ button{ background-color: green;color: white;}
+.tip{ background-color: rgb(248, 235, 221); border-left: 5px red solid; padding: 5px;} 
+.opacity{ opacity: .35;}
+footer{ background-color: rgb(26, 26, 65); color: white;padding: 20px;text-align: center;}
